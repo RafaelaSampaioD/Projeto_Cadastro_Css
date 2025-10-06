@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;/*ele me deixar colocar qualquer tamanho agora na caixa*/
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    display: flex;/*aquele container ele vai exibir como flex dentro dele*/
+    justify-content:center; /*eixo principal*/
+    align-items: center;/*eixo trasversal- alinhamento no eixo*/
+    min-height: 100vh;/*vh-vem de viewport é o min- vem de minimo. O vh é uma caixa aonde quanto mais crece, mais algo dentro dessa caixa cai na pagina  
+    
+    define que o minimo da altura desse elemento ocupa o espaço da vieport*/
+
+    background-image: url(./imagem/thumb-hello.jpg);
+    background-size: cover;
+    background-position:center ;
+    background-repeat: no-repeat;
+
+}
+
+.container{
+    width: 450px;
+    background-color: transparent;
+    border: 2px solid rgba(255,255,255, .2);
+    border-radius: 10px;
+    color: #ffff;
+    padding: 40px 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    backdrop-filter: blur(5px);
+    
+}
+/*alterando o tamanho do meu h1 que está dentro dente container*/
+
+.container h1{
+    font-size: 2.3em;/*o em é relacionado a um valor padrão do elemento(pegar na apostila é depois colocar)
+    
+    
+Relativo ao tamanho da fonte do elemento (2em significa 2 vezes o tamanho da fonte atual)*/
+    text-align: center ;
+
+}
+
+.caixa-botao{
+    position: relative ;
+/*muda a posição do elemento de acordo com a minha nescessidade*/
+width: 100%;
+height: 50px;
+margin:30px 0;
+}
+/*alterando o comportamento do input que está dentro da caixa botao*/
+.caixa-botao input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid;
+    outline:none;
+    padding: 20px 45px 20px 20px;
+    color: #ffffff;
+    border-radius: 40px;
+}
+
+.caixa-botao input::placeholder{
+    color: rgb(151, 233, 169);
+    
+}
+
+.caixa-botao i{
+    position:absolute;
+    right: 20px;
+    top:30%;
+    
+}
+.lembrar-senha{
+    display: flex;
+    justify-content: space-between;
+}
+
+.lembrar-senha{
+    accent-color: #dd454d;
+    margin-right: 5px;
+}
+
+.lembrar-senha a{
+    text-decoration: none;
+    color: #ffffff;
+}
+.lembrar-senha a:hover{
+    text-decoration: underline;
+}
+
+.login{
+    width: 100%;
+    height: 50px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 40px;
+    font-size: 1em;
+    color: #6e9ffa;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    margin: 20px;
+    cursor: pointer ;
+}
+
+.login:hover{background-color: transparent;
+    border: 2px solid;
+    color:#ffffff;
+    transition: 0.5s;
+}
+
+.cadastro{
+    font-size: center;
+    margin: 20px 0 15px; 
+}
+
+.cadastro a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+}
+/*o hover é para quando o mouse estiver em cima, então mudará algo*/
+
+.cadastro a:hover{
+    text-decoration: underline;
+}
+
